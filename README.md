@@ -41,10 +41,11 @@ Key Findings:
 - Median monthly income was $3,202 for employees who left and $5,204 for those who stayed.
 - Lower job satisfaction and poorer work-life balance were associated with higher attrition.
   
-                        Model	Accuracy	        Recall	      F1 Score
-Majority-class baseline	    84.0%	              0.0%	        0.000
-Logistic regression	        75.2%	              61.7%	        0.443
-Decision tree	              72.8%	              63.8%	        0.429
+| Model | Accuracy | Recall | F1 Score |
+| :--- | :---: | :---: | :---: |
+| Majority-class baseline | 84.0% | 0.0% | 0.000 |
+| Logistic regression | 75.2% | 61.7% | 0.443 |
+| Decision tree | 72.8% | 63.8% | 0.429 |
 
 Logistic regression achieved the highest test F1 score, identifying 29 of 47 actual departures.
 
