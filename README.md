@@ -13,7 +13,7 @@ Employee turnover increases recruitment, training, and operational costs. Unders
 
 Dataset:
 ---
-- Source: IBM HR Analytics Employee Attrition & Performance(https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset)
+- Source: [IBM HR Analytics Employee Attrition & Performance](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset)
 - Volume: 1,470 employee records and 35 original variables
 - Target: Attrition (Yes/No)
 - Attrition rate: 16.12% (237 employees)
